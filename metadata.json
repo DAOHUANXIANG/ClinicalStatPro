@@ -1,0 +1,5 @@
+{
+  "name": "ClinicalStatPro",
+  "description": "A professional clinical data analysis tool for generating Baseline Tables (Table 1) comparing two study groups, featuring automatic statistical testing and AI-powered interpretation.",
+  "requestFramePermissions": []
+}
